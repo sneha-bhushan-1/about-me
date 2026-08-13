@@ -25,7 +25,6 @@ My writing focuses on the evolution of enterprise software, service automation, 
 
 *   **ITSM, ITAM & Service Automation:** Insights into modern ticketing workflows, asset management, and scaling enterprise service desks.
 *   **Agentic AI in Enterprise:** Exploring how AI-driven workflows and autonomous agents are transforming modern ITIL processes and user assistance.
-*   **Docs-as-Code Methodology:** Practical guides on managing documentation using Git, GitHub, static site generators (Hugo/Jekyll), and continuous deployment pipelines (Cloudflare Pages).
 *   **UI/UX & Documentation:** The silent bridge between microcopy, interface design, and technical accuracy to create friction-free user experiences.
 
 ### Featured Posts Include:
